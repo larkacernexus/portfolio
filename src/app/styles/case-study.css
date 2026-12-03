@@ -60,3 +60,6 @@
 @media(max-width:700px){.case-device-filters{padding:12px;gap:6px}.case-device-filters button{font-size:12px;padding:8px 10px}.case-device-caption{padding:10px 12px}.case-study .case-device-gallery .case-image-portrait img{max-height:72vh}.case-study .case-device-gallery .case-thumbs button{flex-basis:110px}}
 
 .case-study .case-device-gallery .case-image{padding:0;background:#e8edf3}.case-study .case-device-gallery .case-image img{max-height:78vh;border-radius:0}.case-study .case-device-gallery .case-thumbs button{flex:0 0 156px}.case-device-gallery .case-preview-note{font-size:12px;color:#b7c4d6}
+
+.repository-access-note{font-size:.78rem;line-height:1.5;opacity:.75;flex-basis:100%;margin:.6rem 0 0;}
+.case-heading .case-action + .case-action{margin-inline-start:.6rem;}

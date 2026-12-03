@@ -54,7 +54,7 @@ export const profileData: ProfileData = {
   phone: "0965 933 4337",
   location: "City of Valencia, Philippines",
   linkedin: "https://www.linkedin.com/in/janndhelle-marth-zulueta",
-  github: "https://github.com/janndhelle",
+  github: "https://github.com/larkacernexus",
   summary: [
     "Technically capable AI Automation and Software Specialist with 3+ years of experience implementing, troubleshooting, and optimizing web-based systems, digital workflows, and client solutions.",
     "Experienced with AI tools including Claude, ChatGPT, Gemini, and DeepSeek, with practical knowledge of AI-assisted development, workflow automation, APIs, JSON, databases, and system integrations.",

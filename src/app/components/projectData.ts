@@ -1,5 +1,102 @@
-export type ProjectRecord = { id: string; title: string; description: string; tech: string[]; features: string[]; color: string; category: string; client: string; deployment: string; statusLabel: string; status: string; image: string; fullDescription: string; challenges: string; outcome: string; images: string[]; liveUrl?: string; githubUrl?: string };
+export type ProjectRecord = { id: string; title: string; description: string; tech: string[]; features: string[]; color: string; category: string; client: string; deployment: string; statusLabel: string; status: string; image: string; fullDescription: string; challenges: string; outcome: string; images: string[]; liveUrl?: string; githubUrl?: string; personalGithubUrl?: string; repositoryAccess?: "restricted" | "unknown" };
 export const projects: ProjectRecord[] = [
+{
+  "id": "tableserve",
+  "title": "TableServe \u2014 Restaurant Management Suite",
+  "description": "Local-first restaurant operations software for caf\u00e9s and independent restaurants, with POS, kitchen workflows and QR ordering.",
+  "tech": [
+    "Node.js",
+    "JavaScript",
+    "SQLite",
+    "Go",
+    "Windows"
+  ],
+  "features": [
+    "POS and order management",
+    "Kitchen display and order status",
+    "Table QR ordering",
+    "Inventory and payment workflows",
+    "Editable product templates",
+    "Local network device connections",
+    "Independent restaurant databases and backups"
+  ],
+  "color": "#438c72",
+  "category": "Desktop",
+  "client": "Independent product development",
+  "deployment": "Windows installer \u00b7 Local network browser clients",
+  "statusLabel": "Development release \u00b7 Windows testing",
+  "status": "pending",
+  "image": "/images/projects/tableserve/cover.svg",
+  "fullDescription": "TableServe combines restaurant operations in a local-first application designed to run on a restaurant-owned computer. Staff can connect from other devices on the same network. The menu editor includes optional starter templates that owners can review and customize.",
+  "challenges": "Simplifying installation and discovery for non-technical owners while protecting restaurant data and handling concurrent transactions.",
+  "outcome": "A Windows distribution and local restaurant workflows have been developed. Physical device testing, upgrade and uninstall workflows, and production readiness remain under evaluation.",
+  "images": [
+    "/images/projects/tableserve/cover.svg"
+  ]
+},
+{
+  "id": "daywise",
+  "title": "Daywise \u2014 Personal Productivity & Finance",
+  "description": "Flutter Android companion for daily planning, focus sessions and personal money management.",
+  "tech": [
+    "Flutter",
+    "Dart",
+    "Android"
+  ],
+  "features": [
+    "Daily planning and task organization",
+    "Focus sessions",
+    "Personal finance and debt tracking",
+    "Profile and settings",
+    "Standalone Android APK packaging"
+  ],
+  "color": "#6984d9",
+  "category": "Mobile",
+  "client": "Independent product development",
+  "deployment": "Standalone Android APK",
+  "statusLabel": "Android development build",
+  "status": "pending",
+  "image": "/images/projects/daywise/cover.svg",
+  "fullDescription": "Daywise brings daily organization and personal finance into a mobile application. Its finance workflow distinguishes debt from available money, allowing users to represent borrowed funds separately.",
+  "challenges": "Designing consistent local state and a clear finance model while packaging a standalone Android application.",
+  "outcome": "A signed Android APK was generated during development. Store publication and comprehensive device testing are not verified.",
+  "images": [
+    "/images/projects/daywise/cover.svg"
+  ]
+},
+    {
+      id: 'student-marketplace',
+      title: 'Student Marketplace',
+      description: 'Campus-focused full-stack marketplace for students to list, discover, buy and sell items.',
+      tech: ['Laravel', 'Inertia.js', 'React', 'MySQL'],
+      features: ['Student-focused item listings', 'Buyer and seller accounts', 'Campus-scoped marketplace'],
+      color: '#8b5cf6',
+      category: 'Web',
+      client: 'Personal Startup Project',
+      deployment: 'Web application · GitHub source repository',
+      statusLabel: 'Development release · Not publicly launched',
+      status: 'pending',
+      image: '/images/projects/marketplace/marketplace-1.jpg',
+      fullDescription: 'A marketplace platform for students to buy and sell items within their campus. Built with Laravel and React. The project is maintained as an independent startup application, with source code hosted on GitHub.',
+      challenges: 'Designing a campus-scoped marketplace that feels trustworthy and easy to use.',
+      outcome: 'Source repository available to authorized users; public launch and production deployment have not been verified.',
+      images: [
+        '/images/projects/marketplace/marketplace-1.jpg',
+      ]
+    },
+{
+  id: 'nexus-jarvis', title: 'Nexus JARVIS — Smart TV Assistant',
+  description: 'Local AI assistant prototype connecting a phone interface with a smart TV display.',
+  tech: ['Node.js', 'JavaScript', 'Ollama', 'Qwen', 'Web APIs'],
+  features: ['Phone-based assistant controls', 'Local AI model integration', 'Smart TV browser display', 'Local network connection with PIN'],
+  color: '#4294b8', category: 'Web', client: 'Independent prototype',
+  deployment: 'Local network · Phone and smart TV browser', statusLabel: 'Prototype · Device integration testing', status: 'pending',
+  image: '/images/projects/nexus-jarvis/cover.svg',
+  fullDescription: 'A JARVIS-inspired local assistant designed to connect a phone and smart TV using a Node.js server and a local language model. The TV browser connection was tested during development.',
+  challenges: 'Reliable device discovery, television browser compatibility and spoken responses.',
+  outcome: 'Local TV connection demonstrated; automatic TV launch and voice output remain under development.',
+  images: ['/images/projects/nexus-jarvis/cover.svg']
+},
 {
   "id": "cbi-grade-system",
   "title": "Central Bukidnon Institute — CBI Enterprise",
@@ -50,6 +147,9 @@ export const projects: ProjectRecord[] = [
   "title": "BuhayKaya — Household & Fitness Companion",
   "description": "Local-first Filipino household toolkit with budget-friendly recipes, meal planning, expense tracking and a gram-based fitness calorie calculator.",
   "tech": [
+    "Flutter",
+    "Dart",
+    "Android",
     "JavaScript",
     "HTML5",
     "CSS3",
@@ -65,18 +165,19 @@ export const projects: ProjectRecord[] = [
     "46 searchable food energy estimates with raw and cooked food distinctions",
     "Real-time calories per gram and meal totals, with target-based portion calculation",
     "Custom nutrition-label foods and date-based meal logging",
-    "Responsive interface and service-worker app-shell caching"
+    "Responsive interface and service-worker app-shell caching",
+    "Flutter Android companion with local notification integration"
   ],
   "color": "#417c57",
-  "category": "Personal",
+  "category": "Mobile",
   "client": "Independent household and fitness project",
-  "deployment": "Static web application · Vercel",
-  "statusLabel": "Fitness edition · Live website",
+  "deployment": "Android development app · Web companion",
+  "statusLabel": "Android development · Web companion",
   "status": "completed",
   "image": "/images/projects/buhaykaya/cover.webp",
-  "fullDescription": "BuhayKaya is a local-first household companion for Filipino users who want to plan affordable meals, manage household expenses and track food intake. The fitness workspace lets users build meals from weighed ingredients, calculate calories from edible gram weights and adjust one food portion toward a user-defined target. The application stores meal logs, custom foods, pantry and budget data in the browser without an account. Food energy and price estimates are manually curated, not a live nutrition database or personalized dietary advice.",
+  "fullDescription": "BuhayKaya includes a Flutter Android companion alongside its original web application. BuhayKaya is a local-first household companion for Filipino users who want to plan affordable meals, manage household expenses and track food intake. The fitness workspace lets users build meals from weighed ingredients, calculate calories from edible gram weights and adjust one food portion toward a user-defined target. The application stores meal logs, custom foods, pantry and budget data in the browser without an account. Food energy and price estimates are manually curated, not a live nutrition database or personalized dietary advice.",
   "challenges": "Maintaining accurate arithmetic across gram weights and serving sizes, distinguishing raw and cooked food values, handling missing online recipe details and preserving existing household workflows without adding server dependencies.",
-  "outcome": "A responsive static application with an integrated household toolkit and fitness meal builder. All nine automated tests and the production build passed in the developer’s local environment. Live deployment of the fitness revision and offline installation have not been independently verified.",
+  "outcome": "A responsive static application with an integrated household toolkit and fitness meal builder. All nine automated tests and the production build passed in the developer’s local environment. The Flutter companion has undergone static analysis and engine tests; physical device and store release verification remain pending. Gallery images depict the web companion.",
   "images": [
     "/images/projects/individual-devices/buhaykaya/01-desktop.webp",
     "/images/projects/individual-devices/buhaykaya/02-laptop.webp",
@@ -869,24 +970,20 @@ export const projects: ProjectRecord[] = [
         '/images/projects/romantic/romantic-album-5.jpg',
       ]
     },
-    {
-      id: 'student-marketplace',
-      title: 'Student Marketplace',
-      description: 'Marketplace platform for students to buy and sell items within their campus. Personal startup project — development paused pending funding.',
-      tech: ['Laravel', 'Inertia.js', 'React', 'MySQL'],
-      features: ['Listings', 'Buyer/Seller Accounts', 'Campus-Only Marketplace'],
-      color: '#8b5cf6',
-      category: 'Personal',
-      client: 'Personal Startup Project',
-      deployment: 'Web app',
-      statusLabel: 'In Development',
-      status: 'pending',
-      image: '/images/projects/marketplace/marketplace-1.jpg',
-      fullDescription: 'A marketplace platform for students to buy and sell items within their campus. Built with Laravel and React. Development is currently paused pending funding.',
-      challenges: 'Designing a campus-scoped marketplace that feels trustworthy and easy to use.',
-      outcome: 'In development — not yet launched.',
-      images: [
-        '/images/projects/marketplace/marketplace-1.jpg',
-      ]
-    },
+
   ];
+
+// Repository destinations confirmed in the developer's GitHub workflow.
+const repositoryNames: Record<string, string> = {
+  'daywise': 'daywise', 'buhaykaya': 'buhaykaya',
+  'student-marketplace': 'student-marketplace', 'anatomica': 'anatomica',
+  'medmind': 'medmind', 'aether-webgl': 'aether-webgl',
+};
+for (const project of projects) {
+  const repo = repositoryNames[project.id];
+  if (repo) {
+    project.githubUrl = `https://github.com/larkacernexus/${repo}`;
+    project.personalGithubUrl = `https://github.com/LARKACER3310/${repo}`;
+    project.repositoryAccess = project.id === 'student-marketplace' ? 'restricted' : 'unknown';
+  }
+}
